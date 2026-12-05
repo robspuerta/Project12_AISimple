@@ -1,0 +1,28 @@
+# AI Simple
+
+## Context
+Spanish speakers wanted to create images, videos and songs with AI, but the available tools were either not built for them or required technical setup (models, settings, research) before the first result. Many gave up before creating anything. Paying in dollars was a second barrier in Latin America.
+
+The solution was [AI Simple](https://aisimple.app/), a one-screen creator in Spanish that brings the most common AI creation tools together, with no model or settings to choose, a shareable result page, and token purchases through Mercado Pago. I built it alone, as a business test with no team and no budget.
+
+<!-- Product image or GIF -->
+
+## My Role
+- **Discovery before building.** I ran interviews, mapped the frictions people hit and benchmarked existing tools. Complexity was blocking creation: people weren't failing at being creative, they were failing at configuration.
+- **MVP as an executable hypothesis.** The bet was simple: does reducing friction get people to a first good result? I built it with AI on Replit and went live in 5 days.
+- **Measured from day one.** PostHog for recurrence and Time to WOW, dashboards per journey stage, and constant review of session recordings.
+- **Let behavior steer the roadmap.** Music turned out to be the most used and most shared tool, so I cut the catalog from 18 tools to 14 and let music lead. When recordings showed people didn't know what to ask for, I added examples and a community gallery.
+- **Knew when to stop.** The next big fix (rewriting users' prompts) was a different product with a different cost. It wasn't worth my time, so I paused the business.
+
+## Impact
+- **Live in 5 days**, built and run by one person.
+- **Time to WOW from 3.5 to 2 minutes.**
+- Real users, organic growth through shared results, and a working token purchase flow.
+- An unexpected winner: users made love songs for their wives.
+
+Build log: [Week 1](https://www.linkedin.com/posts/robin-puerta_activity-7431680499158401026) · [Week 2](https://www.linkedin.com/posts/robin-puerta_activity-7434206072959160321) · [Week 3](https://www.linkedin.com/posts/robin-puerta_activity-7436742834621390849)
+
+<!-- Metrics image -->
+
+---
+[Back to Robin's profile](https://github.com/robspuerta)
