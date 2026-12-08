@@ -22,7 +22,7 @@ The solution was [AI Simple](https://aisimple.app/), a Spanish-native SaaS that 
 - **Time to WOW from 3.5 to 2 minutes.**
 - **An organic acquisition loop.** Every result had its own share page. Shared songs and images brought in new users, who created and shared their own, with no paid ads.
 - Real users and a working token purchase flow.
-- An unexpected winner: users made love songs for their wives because Valentine's Day was around the corner.
+- **An unexpected winner:** users made love songs for their wives because Valentine's Day was around the corner. A personalized song is something that ChatGPT cannot do... yet.
 
 <p align="center">
   <a href="assets/community-creations.png#gh-dark-mode-only"><img src="assets/community-creations.png" width="760" alt="Creaciones de la Comunidad: the AI Simple community gallery"></a>
