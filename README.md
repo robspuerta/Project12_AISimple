@@ -17,6 +17,10 @@ The solution was [AI Simple](https://aisimple.app/), a Spanish-native SaaS that 
 - **Let behavior steer the roadmap.** Music turned out to be the most used and most shared tool, so I cut the catalog from 18 tools to 14 and let music lead. When recordings showed people didn't know what to ask for, I added examples and a community gallery.
 - **Knew when to stop.** People were in fact creating content and sharing it. I realized the next big challenge was helping them improve their prompts to generate better results. Adding this extra layer is feasible, but with the initial hypothesis confirmed, it was time to pause.
 
+| Week 1: Launch | Week 2: First signals | Week 3: What users showed |
+|:---:|:---:|:---:|
+| <a href="https://www.linkedin.com/feed/update/urn:li:activity:7431680499158401026/"><img src="assets/linkedin-week1.png" width="260" alt="Week 1 LinkedIn post: launch of AI Simple"></a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7434206072959160321/"><img src="assets/linkedin-week2.png" width="260" alt="Week 2 LinkedIn post: first signals and a generated song"></a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7436742834621390849/"><img src="assets/linkedin-week3.png" width="260" alt="Week 3 LinkedIn post: findings and next steps"></a> |
+
 ## Impact
 - **Live in 5 days**, built and run by one person.
 - **Time to WOW from 3.5 to 2 minutes.**
@@ -29,11 +33,4 @@ The solution was [AI Simple](https://aisimple.app/), a Spanish-native SaaS that 
   <a href="assets/community-creations-light.png#gh-light-mode-only"><img src="assets/community-creations-light.png" width="760" alt="Creaciones de la Comunidad: the AI Simple community gallery"></a>
 </p>
 
-### Build log
-
-| Week 1: Launch | Week 2: First signals | Week 3: What users showed |
-|:---:|:---:|:---:|
-| <a href="https://www.linkedin.com/feed/update/urn:li:activity:7431680499158401026/"><img src="assets/linkedin-week1.png" width="260" alt="Week 1 LinkedIn post: launch of AI Simple"></a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7434206072959160321/"><img src="assets/linkedin-week2.png" width="260" alt="Week 2 LinkedIn post: first signals and a generated song"></a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7436742834621390849/"><img src="assets/linkedin-week3.png" width="260" alt="Week 3 LinkedIn post: findings and next steps"></a> |
-
----
 [Back to Robin's profile](https://github.com/robspuerta)
