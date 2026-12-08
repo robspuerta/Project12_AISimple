@@ -1,9 +1,9 @@
 # AI Simple
 
 ## Context
-Spanish speakers wanted to create images, videos and songs with AI, but the available tools were either not built for them or required technical setup (models, settings, research) before the first result. Many gave up before creating anything. Paying in dollars was a second barrier in Latin America.
+Spanish speakers wanted to create images, videos, and songs with AI, but the available tools were mainly in English or required technical setup (models, settings, research) before they got their first result. Many gave up before creating anything. Paying in dollars was a second barrier in Latin America, with subscription models behind it.
 
-The solution was [AI Simple](https://aisimple.app/), a one-screen creator in Spanish that brings the most common AI creation tools together, with no model or settings to choose, a shareable result page, and token purchases through Mercado Pago. I built it alone, as a business test with no team and no budget.
+The solution was [AI Simple](https://aisimple.app/), a one-screen creator in Spanish that brings together the most common AI creation tools, with complicated settings for the user to choose from, a shareable result page, and on-demand token purchases through Mercado Pago (Latam most used payment system). 
 
 <!-- Product image or GIF -->
 
