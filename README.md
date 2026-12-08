@@ -6,7 +6,12 @@ Spanish speakers wanted to create images, videos, and songs with AI to share the
 The solution was [AI Simple](https://aisimple.app/), a Spanish-native SaaS that brings together the most common AI creation tools, with user-friendly settings, a shareable results page, free tokens to try it before paying, and on-demand token purchases through Mercado Pago (Latin America's leading digital wallet).
 
 <p align="center">
-  <a href="https://aisimple.app/"><img src="assets/aisimple-demo.gif" width="760" alt="AI Simple landing page: Spanish creation tools, the community gallery, and one creation opened with its prompt"></a>
+  <a href="https://aisimple.app/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/aisimple-demo-light.gif">
+      <img src="assets/aisimple-demo.gif" width="760" alt="AI Simple landing page: Spanish creation tools, the community gallery, and one creation opened with its prompt">
+    </picture>
+  </a>
 </p>
 
 ## My Role
@@ -24,7 +29,10 @@ The solution was [AI Simple](https://aisimple.app/), a Spanish-native SaaS that 
 - An unexpected winner: users made love songs for their wives because Valentine's Day was around the corner.
 
 <p align="center">
-  <img src="assets/community-creations.png" width="760" alt="Creaciones de la Comunidad: the AI Simple community gallery">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/community-creations-light.png">
+    <img src="assets/community-creations.png" width="760" alt="Creaciones de la Comunidad: the AI Simple community gallery">
+  </picture>
 </p>
 
 ### Build log
